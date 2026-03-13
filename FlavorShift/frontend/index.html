@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FlavorShift</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>FlavorShift 🌍</h1>
+
+    <div id="auth-section">
+      <input type="email" id="email" placeholder="Email" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div id="translate-section" style="display:none;">
+      <input type="text" id="dish" placeholder="Dish name" />
+      <input type="text" id="fromCuisine" placeholder="From Cuisine" />
+      <input type="text" id="toCuisine" placeholder="To Cuisine" />
+      <button onclick="translate()">Translate</button>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
